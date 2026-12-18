@@ -1,73 +1,25 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="./assets/hero.svg" width="100%" alt="hi, I'm HARSH — AI/ML Coder · Robotics & IoT · Multidisciplinary" />
 
-Currently, two official plugins are available:
+<a href="https://vaquita-five.vercel.app"><img src="./assets/btn-vaquita.svg" height="46" alt="Vaquita" /></a>
+<a href="https://www.linkedin.com/in/harsh-kumar-57593928b/"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+<a href="https://sci-phi.vercel.app"><img src="./assets/btn-sci-live-demo.svg" height="46" alt="SCI live demo" /></a>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img src="./assets/stats.svg" width="100%" alt="On GitHub" />
 
-## React Compiler
+<img src="./assets/hl-oss.svg" width="49%" alt="Open source" />
+<img src="./assets/hl-streak.svg" width="49%" alt="Consistency" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img src="./assets/experience.svg" width="100%" alt="Experience" />
 
-## Expanding the ESLint configuration
+<a href="https://github.com/HARSH22SINGH/boli-voice-ledger"><img src="./assets/project-1.svg" width="49%" alt="Boli Voice Ledger" /></a>
+<a href="https://github.com/HARSH22SINGH/Neuropath_Rehab_HarshSCI"><img src="./assets/project-2.svg" width="49%" alt="Neuropath Rehab" /></a>
+<a href="https://github.com/HARSH22SINGH/studio"><img src="./assets/project-3.svg" width="49%" alt="Vaquita Studio" /></a>
+<a href="https://github.com/HARSH22SINGH/Sci"><img src="./assets/project-4.svg" width="49%" alt="Sci" /></a>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**[Got a robot or a product idea? Say hi on LinkedIn →](https://www.linkedin.com/in/harsh-kumar-57593928b/)**
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+<img src="./assets/heatmap.svg" width="100%" alt="Contributions in the last 6 months" />
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+</div>
